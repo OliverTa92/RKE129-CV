@@ -274,3 +274,12 @@ footer {
         grid-template-rows: auto;
     }
 }
+
+.cv-photo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    
+    cursor: pointer;
+    transition: opacity 0.3s ease-in-out;
+}
